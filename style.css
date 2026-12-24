@@ -1,0 +1,564 @@
+ * {
+    margin: 0%;
+    padding: 0%;
+    font-family: sans-serif;
+     /* background-color: #000000;
+    color: white;*/
+    box-sizing: border-box;
+   }
+   body{
+     background-color: #000000;
+    color: white;
+    
+   }
+   
+ 
+
+ header {
+    background-image: url(backgroung-image.png);
+    position: relative;
+    background-size: cover;
+    height: 705px;
+ }
+
+ .background {
+    height: 705px;
+    width: 100%;
+    background-color: black;
+    position: absolute;
+    opacity: 0.75;
+ }
+
+ .nave-bar {
+    display: flex;
+    align-items: center;
+    height: 150px;
+    background: linear-gradient(to bottom, #000000, transparent);
+ }
+
+ .logo {
+    background-image: url(netflix.png);
+    background-size: cover;
+    height: 70px;
+    width: 160px;
+    margin-bottom: 70px;
+ }
+
+ .btn-lang {
+    height: 35px;
+    width: 120px;
+    margin-left: 700px;
+    margin-bottom: 70px;
+    background-color: black;
+    color: aliceblue;
+    border-radius: 5px;
+ }
+
+ .sign-in {
+    height: 30px;
+    width: 90px;
+    border-radius: 3px;
+    background-color: rgb(253, 0, 0);
+    color: aliceblue;
+    border: transparent;
+ }
+
+ .head {
+    color: azure;
+    height: 80px;
+    width: 390px;
+    margin-top: 180px;
+    margin-left: 500px;
+    text-align: center;
+ }
+
+ .price {
+    color: aliceblue;
+    margin-left: 580px;
+    width: 240px;
+    text-align: center;
+ }
+
+ .h3membership {
+    color: aliceblue;
+    width: 500px;
+    margin-top: 10px;
+    text-align: center;
+    margin-left: 440px;
+ }
+
+ .email-get {
+    display: flex;
+    margin-top: 80px;
+    margin-left: 550px;
+    width: 320px;
+    height: 40px;
+    justify-content: center;
+    align-items: center;
+ }
+
+ .einput {
+    height: 35px;
+    width: 220px;
+    color: aliceblue;
+    background-color: #000000;
+    border-radius: 4px;
+    font-size: medium;
+    padding-left: 20px;
+    border: 1px solid;
+ }
+
+ .get-btn {
+    height: 38px;
+    width: 120px;
+    background-color: rgb(300, 6, 6);
+    color: aliceblue;
+    border: transparent;
+    margin-left: 10px;
+    border-radius: 4px;
+ }
+ #get{
+   background-color: rgb(300,6,6);
+ }
+
+ .line {
+    margin-top: 125px;
+    height: 8px;
+    width: 100%;
+ }
+
+
+ /* Movie Section */
+
+.movie-section {
+    width: 100%;
+    padding: 30px 10%;
+    margin-top: 20px;
+}
+
+.movie-heading {
+    margin-bottom: 25px;
+    font-size: 25px;
+}
+
+.movie-list {
+    display: flex;
+    gap: 35px;
+    overflow-x: auto;
+    padding: 10px 15px 25px;
+}
+
+.movie {
+    position: relative;
+    min-width: 170px;
+    height: 240px;
+    transition: 0.3s;
+}
+
+.movie img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.movie span {
+    position: absolute;
+    bottom: -15px;
+    left: -15px;
+    font-size: 90px;
+    font-weight: bold;
+    color: black;
+    -webkit-text-stroke: 2px white;
+    z-index: 2;
+}
+
+.movie:hover {
+    transform: scale(1.07);
+}
+
+.movie-list::-webkit-scrollbar {
+    height: 5px;
+}
+
+.movie-list::-webkit-scrollbar-thumb {
+    background: #555;
+    border-radius: 10px;
+}
+.movieheading{
+   margin-top: 60px;
+   padding-left: 150px;
+}
+
+.cardheading{
+   margin-top: 60px;
+   padding-left: 150px;
+}
+.card-container{
+   margin-top: 10px;
+   display: flex;
+   margin-left: 50px;
+}
+
+
+/* card1 */
+.card1{
+   border-radius: 10px;
+   margin-left: 100px;
+   margin-top: 20px;
+   background: #2e4180;
+  background: radial-gradient(circle, rgba(46, 65, 128, 1) 0%, rgba(97, 45, 56, 1) 100%);
+   height: 250px;
+   width: 250px;
+}
+.card1head{
+   padding-top: 20px;
+   padding-left: 5px;
+}
+
+.card1para{
+   padding-top:40px;
+   padding-left: 5px;
+}
+
+.t{
+   padding-top: 90px;
+   padding-left: 220px;
+}
+   /* card2 */
+.card2{
+     border-radius: 10px;
+   margin-left: 20px;
+   margin-top: 20px;
+   background: #2e4180;
+  background: radial-gradient(circle, rgba(46, 65, 128, 1) 0%, rgba(97, 45, 56, 1) 100%);
+   height: 250px;
+   width: 250px;
+}
+
+.card2head{
+    padding-top:20px;
+   padding-left: 5px;
+}
+.card2para{
+      padding-top:40px;
+   padding-left: 5px;
+}
+
+.d{
+    padding-top: 90px;
+   padding-left: 220px;
+}
+
+   /* card3 */
+.card3{
+     border-radius: 10px;
+   margin-left: 20px;
+   margin-top: 20px;
+   background: #2e4180;
+  background: radial-gradient(circle, rgba(46, 65, 128, 1) 0%, rgba(97, 45, 56, 1) 100%);
+   height: 250px;
+   width: 250px;
+}
+
+ .card3head{
+   padding-top:20px;
+   padding-left: 5px;
+ }
+
+   .card3para{
+        padding-top:40px;
+        padding-left: 5px;
+   }
+
+   .s{
+        padding-top: 90px;
+        padding-left: 220px;
+   } 
+
+   /* card4 */
+.card4{
+     border-radius: 10px;
+   margin-left: 20px;
+   margin-top: 20px;
+   background: #2e4180;
+  background: radial-gradient(circle, rgba(46, 65, 128, 1) 0%, rgba(97, 45, 56, 1) 100%);
+   height: 250px;
+   width: 250px;
+}
+
+.card4head{
+     padding-top:20px;
+     padding-left: 5px;
+}
+
+.card4para{
+    padding-top:40px;
+        padding-left: 5px;
+}
+
+.e{
+  padding-top: 74px;
+  padding-left: 220px
+}
+
+
+/* footer section */
+
+.footpara{
+   margin-top: 80px;
+}
+ 
+.parafoot{
+  text-align: center;
+  margin-top: 800px;
+}
+
+
+
+ .email-get2 {
+    display: flex;
+    margin-top: 60px;
+    margin-left: 550px;
+    width: 320px;
+    height: 40px;
+    justify-content: center;
+    align-items: center;
+ }
+
+ .einput2 {
+    height: 35px;
+    width: 500px;
+    color: aliceblue;
+    background-color: #000000;
+    border-radius: 4px;
+    font-size: medium;
+    padding-left: 20px;
+    border: 1px solid;
+ }
+
+ .get-btn2 {
+    height: 38px;
+    width: 120px;
+    background-color: rgb(300, 6, 6);
+    color: aliceblue;
+    border: transparent;
+    margin-left: 10px;
+    border-radius: 4px;
+ }
+
+.footdis{
+   color: rgb(120, 128, 136);
+}
+
+ .foot-container{
+   display: flex;
+   color: rgb(120, 128, 136);
+   font-size: smaller;
+ }
+.footd1{
+   width: 300px;
+}
+
+ #get2{
+   background-color: rgb(300,6,6);
+ }
+
+ .footdis{
+   margin-top: 50px;
+   margin-left: 150px;
+ }
+
+#d1{
+  margin-top: 50px;
+  margin-left: 150px;
+ }
+
+ #d2{
+  margin-top: 20px;
+  margin-left: 150px;
+ }
+
+ #d3{
+  margin-top: 20px;
+  margin-left: 150px;
+ }
+
+ #d4{
+  margin-top: 20px;
+  margin-left: 150px;
+  margin-bottom: 50px;
+ }
+
+
+
+
+#dd1{
+  margin-top: 50px;
+  margin-left: 150px;
+ }
+
+ #dd2{
+  margin-top: 20px;
+  margin-left: 150px;
+ }
+
+ #dd3{
+  margin-top: 20px;
+  margin-left: 150px;
+ }
+
+ #dd4{
+  margin-top: 20px;
+  margin-left: 150px;
+  margin-bottom: 50px;
+ }
+
+
+
+ #ddd1{
+  margin-top: 50px;
+  margin-left: 150px;
+ }
+
+ #ddd2{
+  margin-top: 20px;
+  margin-left: 150px;
+ }
+
+ #ddd3{
+  margin-top: 20px;
+  margin-left: 150px;
+ }
+
+ #ddd4{
+  margin-top: 20px;
+  margin-left: 150px;
+  margin-bottom: 50px;
+ }
+
+ 
+ #dddd1{
+  margin-top: 50px;
+  margin-left: 150px;
+ }
+
+ #dddd2{
+  margin-top: 20px;
+  margin-left: 150px;
+ }
+
+ #dddd3{
+  margin-top: 20px;
+  margin-left: 150px;
+ }
+
+ .btn-lang1 {
+    height: 35px;
+    width: 120px;
+    margin-left: 150px;
+    margin-bottom: 30px;
+    background-color: black;
+    color: aliceblue;
+    border-radius: 5px;
+ }
+
+
+.ind{
+   margin-left: 150px;
+    color: rgb(120, 128, 136);
+}
+
+.lastline{
+margin-left: 150px;
+margin-top: 30px;
+margin-bottom: 70px;
+    color: rgb(120, 128, 136);
+    font-size: smaller;
+}
+
+button:hover{
+   cursor: pointer;
+}
+
+ .card{
+            background-image: url('image2.png');
+            background-repeat: no-repeat;
+            background-size: contain;
+            width: 200px;
+            height: 200px;
+            } 
+
+
+  
+
+
+
+
+
+/* RESPONSIVE DESIGN */
+
+/* All devices */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+img, video {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+
+    .container {
+        width: 90%;
+        margin: auto;
+    }
+
+    .row {
+        flex-wrap: wrap;
+    }
+
+    img {
+        max-width: 100%;
+    }
+
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+
+    .container {
+        width: 95%;
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: clamp(24px, 7vw, 36px);
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    p {
+        font-size: 15px;
+    }
+
+    button {
+        max-width: 100%;
+    }
+
+}
